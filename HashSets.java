@@ -1,7 +1,6 @@
 import java.util.HashSet;
 
 import javax.swing.text.html.HTMLDocument.Iterator;
-
 public class HashSets {
     public static void main(String[] args) {
         HashSet<Integer> set = new HashSet<>();
